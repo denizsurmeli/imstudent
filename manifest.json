@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "BUmail Auto Login",
+  "version": "1.0",
+  "description": "Automatically selects Bogazici student email server and clicks login on BUmail",
+  "content_scripts": [
+    {
+      "matches": ["https://bumail.bogazici.edu.tr/*"],
+      "js": ["dist/content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "permissions": [
+    "activeTab"
+  ]
+}
